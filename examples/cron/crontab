@@ -1,0 +1,5 @@
+# Example crontab: a job in the DST danger window, plus a dense one.
+TZ=Europe/Prague
+30 2 * * * /usr/local/bin/invoice-run
+*/5 * * * * /usr/local/bin/heartbeat
+15 4 * * 1-5 /usr/local/bin/weekday-report
