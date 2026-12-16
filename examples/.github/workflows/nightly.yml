@@ -1,0 +1,10 @@
+name: nightly
+on:
+  schedule:
+    # Intended as 02:30 Prague time, but GitHub Actions runs in UTC.
+    - cron: '30 2 * * *'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo nightly
