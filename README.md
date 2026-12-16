@@ -14,7 +14,7 @@ schedguard scans a whole repository, finds all of these at once, simulates each 
 ## Quick start
 
 ```sh
-go build -o schedguard ./cmd/schedguard
+go build -o schedguard .
 
 # Scan the current repository, assuming Europe/Prague local time
 ./schedguard scan . --tz Europe/Prague
@@ -136,7 +136,7 @@ Flags may come before or after the path, as `--tz Europe/Prague` or `--tz=Europe
 ```yaml
 - name: Audit schedules for DST hazards
   run: |
-    go run github.com/Bloby22/schedguard/cmd/schedguard@latest scan . --tz Europe/Prague
+    go run github.com/Bloby22/schedguard@latest scan . --tz Europe/Prague
 ```
 
 (Or build the binary in an earlier step; schedguard has no dependencies beyond the Go standard library.)
