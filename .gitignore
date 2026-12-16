@@ -1,0 +1,4 @@
+/schedguard
+*.test
+*.out
+coverage.out
