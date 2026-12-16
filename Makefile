@@ -1,7 +1,7 @@
 .PHONY: build test vet fmt check example
 
 build:
-	go build -o schedguard ./cmd/schedguard
+	go build -o schedguard .
 
 test:
 	go test ./...
